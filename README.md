@@ -82,8 +82,6 @@ Test assignment: REST API with category and product modules.
 - **Stack:** FastAPI, MySQL, phpMyAdmin, Apache2, all in Docker
 - **Extras:** database seeder, Postman collection, detailed README
 
-> 💡 Pin your best 6 repositories above this section using **Customize your pins**.
-
 ---
 
 ## 📊 GitHub stats
