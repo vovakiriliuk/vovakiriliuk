@@ -84,19 +84,6 @@ Test assignment: REST API with category and product modules.
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-![Vova's GitHub stats](https://github-readme-stats.vercel.app/api?username=vovakiriliuk&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vovakiriliuk&layout=compact&theme=tokyonight&hide_border=true)
-
-![Streak](https://streak-stats.demolab.com/?user=vovakiriliuk&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 📫 Let's connect
 
 <div align="center">
